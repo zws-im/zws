@@ -350,8 +350,8 @@ importers:
         specifier: workspace:*
         version: link:../api
       apexcharts:
-        specifier: 8.9.1
-        version: 8.9.1
+        specifier: 8.9.2
+        version: 8.9.2
       clsx:
         specifier: 2.1.1
         version: 2.1.1
@@ -372,7 +372,7 @@ importers:
         version: 19.3.1
       react-apexcharts:
         specifier: 2.2.1
-        version: 2.2.1(apexcharts@8.9.1)(react@19.3.1)
+        version: 2.2.1(apexcharts@8.9.2)(react@19.3.1)
       react-dom:
         specifier: 19.3.1
         version: 19.3.1(react@19.3.1)
@@ -3137,8 +3137,8 @@ packages:
   apex-commons@0.11.0:
     resolution: {integrity: sha512-r0t1hq4eNzjqRHlf0qG9jiwhd3g/68A9QvgVyjres4oif72NWA1pcvFizpx7gjc/SPECALq0KkL5f12ODIDBPA==}
 
-  apexcharts@8.9.1:
-    resolution: {integrity: sha512-0SsOUfiEsJblL9tB8IoHfpSMq1cxBnA3v8TNDPA9zfe7gDUVXEfNQte1kdVztsWVQuNPIoZZ3/591LkEwgxuLA==}
+  apexcharts@8.9.2:
+    resolution: {integrity: sha512-umT5yjzppOn4X69BQ+QBg0OMtgNtyo0sahYPk8TKB6aV25o0rGIZYIa01R1dqZnXc5r1M1YlAl4NntZJtCAgEg==}
     engines: {node: ^20.19.0 || ^22.12.0 || >=24.0.0}
 
   apg-lite@1.0.5:
@@ -8601,7 +8601,7 @@ snapshots:
 
   apex-commons@0.11.0: {}
 
-  apexcharts@8.9.1:
+  apexcharts@8.9.2:
     dependencies:
       apex-commons: 0.11.0
 
@@ -10211,9 +10211,9 @@ snapshots:
       iconv-lite: 0.7.3
       unpipe: 1.0.0
 
-  react-apexcharts@2.2.1(apexcharts@8.9.1)(react@19.3.1):
+  react-apexcharts@2.2.1(apexcharts@8.9.2)(react@19.3.1):
     dependencies:
-      apexcharts: 8.9.1
+      apexcharts: 8.9.2
       prop-types: 15.8.1
       react: 19.3.1
 
