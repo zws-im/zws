@@ -39,7 +39,7 @@
 		"@zws.im/api": "workspace:*",
 		"apexcharts": "8.10.0",
 		"clsx": "2.1.1",
-		"framer-motion": "14.14.0",
+		"framer-motion": "15.0.1",
 		"millify": "6.1.0",
 		"next": "16.5.0",
 		"next-plausible": "4.0.0",
