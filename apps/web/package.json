@@ -55,7 +55,7 @@
 		"@trpc/server": "11.36.9",
 		"@tsconfig/next": "2.0.7",
 		"@types/swagger-ui-react": "5.18.0",
-		"miniflare": "5.20261019.0-beta",
+		"miniflare": "5.20261208.1",
 		"wrangler": "4.164.0"
 	},
 	"engines": {
