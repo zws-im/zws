@@ -235,8 +235,8 @@ importers:
         specifier: 11.23.0
         version: 11.23.0(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@10.2.2))(@nestjs/core@12.6.3)
       '@trpc/server':
-        specifier: 11.36.9
-        version: 11.36.9(@types/express@5.0.6)(@types/ws@8.5.10)(next@16.5.1(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.0.2)
+        specifier: 11.36.11
+        version: 11.36.11(@types/express@5.0.6)(@types/ws@8.5.10)(next@16.5.1(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.0.2)
       convert:
         specifier: 8.2.1
         version: 8.2.1
@@ -284,8 +284,8 @@ importers:
         specifier: 12.2.2
         version: 12.2.2(supports-color@10.2.2)
       '@trpc/client':
-        specifier: 11.36.9
-        version: 11.36.9(@trpc/server@11.36.9(@types/express@5.0.6)(@types/ws@8.5.10)(next@16.5.1(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.0.2))(typescript@7.0.2)
+        specifier: 11.36.11
+        version: 11.36.11(@trpc/server@11.36.11(@types/express@5.0.6)(@types/ws@8.5.10)(next@16.5.1(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.0.2))(typescript@7.0.2)
       '@tsconfig/node26':
         specifier: 26.0.2
         version: 26.0.2
@@ -332,11 +332,11 @@ importers:
         specifier: 5.108.7
         version: 5.108.7(@types/react@19.3.3)(react@19.3.1)
       '@trpc/client':
-        specifier: 11.36.9
-        version: 11.36.9(@trpc/server@11.36.9(@types/express@5.0.6)(@types/ws@8.5.10)(next@16.5.1(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.0.2))(typescript@7.0.2)
+        specifier: 11.36.11
+        version: 11.36.11(@trpc/server@11.36.11(@types/express@5.0.6)(@types/ws@8.5.10)(next@16.5.1(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.0.2))(typescript@7.0.2)
       '@trpc/tanstack-react-query':
-        specifier: 11.36.9
-        version: 11.36.9(@tanstack/react-query@5.108.7(@types/react@19.3.3)(react@19.3.1))(@trpc/client@11.36.9(@trpc/server@11.36.9(@types/express@5.0.6)(@types/ws@8.5.10)(next@16.5.1(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.0.2))(typescript@7.0.2))(@trpc/server@11.36.9(@types/express@5.0.6)(@types/ws@8.5.10)(next@16.5.1(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.0.2))(react@19.3.1)(typescript@7.0.2)
+        specifier: 11.36.11
+        version: 11.36.11(@tanstack/react-query@5.108.7(@types/react@19.3.3)(react@19.3.1))(@trpc/client@11.36.11(@trpc/server@11.36.11(@types/express@5.0.6)(@types/ws@8.5.10)(next@16.5.1(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.0.2))(typescript@7.0.2))(@trpc/server@11.36.11(@types/express@5.0.6)(@types/ws@8.5.10)(next@16.5.1(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.0.2))(react@19.3.1)(typescript@7.0.2)
       '@types/node':
         specifier: 26.6.12
         version: 26.6.12
@@ -390,8 +390,8 @@ importers:
         version: 7.0.2
     devDependencies:
       '@trpc/server':
-        specifier: 11.36.9
-        version: 11.36.9(@types/express@5.0.6)(@types/ws@8.5.10)(next@16.5.1(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.0.2)
+        specifier: 11.36.11
+        version: 11.36.11(@types/express@5.0.6)(@types/ws@8.5.10)(next@16.5.1(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.0.2)
       '@tsconfig/next':
         specifier: 2.0.7
         version: 2.0.7
@@ -2861,14 +2861,14 @@ packages:
       tree-sitter:
         optional: true
 
-  '@trpc/client@11.36.9':
-    resolution: {integrity: sha512-nt+1L0PgIqrR3D6G0ZPOKMNFMIxJCvW2MUTttN3cfsi5mSLcqHtZrLhTUnO5JfPJNL2ZjyHwGtQhQDInkyiOiA==}
+  '@trpc/client@11.36.11':
+    resolution: {integrity: sha512-0AlXvcgFi7tzdyw1RqUAeg2eDsIfo/j0tsyJdZD6zF4R9cFO6OZ4Lss+3WMxTQ2Rd6jWuMw8/BjWHOa97j9h/w==}
     peerDependencies:
-      '@trpc/server': 11.36.9
+      '@trpc/server': 11.36.11
       typescript: '>=5.7.2'
 
-  '@trpc/server@11.36.9':
-    resolution: {integrity: sha512-lT5sMYx6yBu1xDwAIVdJGMvNGv+BpkMqMq3k0i7dQZZZOiCd/qE6Etl3TQN7/YmAHw48uZWyyNA1wJJVRax/sA==}
+  '@trpc/server@11.36.11':
+    resolution: {integrity: sha512-fzxmPBheoblnRdTudr51CJBLiq2iYxpzZZ4wZ1IWzWTCohdlmCfpKZGBrPQ3VCVpbVSR+Pnn5hX0s3dVJb7+Ug==}
     peerDependencies:
       '@types/aws-lambda': '*'
       '@types/express': '*'
@@ -2888,12 +2888,12 @@ packages:
       next:
         optional: true
 
-  '@trpc/tanstack-react-query@11.36.9':
-    resolution: {integrity: sha512-j/2CnoOJ/rlM6yXdEa0jPePdaSz2Yd/L4k2YzUc9XUiyZy81oiKVp9Ka96OJPlv2fies1icocOZ2sLh1qEiZTw==}
+  '@trpc/tanstack-react-query@11.36.11':
+    resolution: {integrity: sha512-enqPE9fqz6KIETBr+PE+P0+iJJdFD+hrW8jEwcVZ2EIMNT1dcbJ9yRPaZhhdP187fGnvEEAUBA0NpNqUtgwjvw==}
     peerDependencies:
       '@tanstack/react-query': ^5.106.0
-      '@trpc/client': 11.36.9
-      '@trpc/server': 11.36.9
+      '@trpc/client': 11.36.11
+      '@trpc/server': 11.36.11
       react: '>=18.2.0'
       typescript: '>=5.7.2'
 
@@ -8118,12 +8118,12 @@ snapshots:
       tree-sitter: 0.22.4
     optional: true
 
-  '@trpc/client@11.36.9(@trpc/server@11.36.9(@types/express@5.0.6)(@types/ws@8.5.10)(next@16.5.1(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.0.2))(typescript@7.0.2)':
+  '@trpc/client@11.36.11(@trpc/server@11.36.11(@types/express@5.0.6)(@types/ws@8.5.10)(next@16.5.1(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.0.2))(typescript@7.0.2)':
     dependencies:
-      '@trpc/server': 11.36.9(@types/express@5.0.6)(@types/ws@8.5.10)(next@16.5.1(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.0.2)
+      '@trpc/server': 11.36.11(@types/express@5.0.6)(@types/ws@8.5.10)(next@16.5.1(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.0.2)
       typescript: 7.0.2
 
-  '@trpc/server@11.36.9(@types/express@5.0.6)(@types/ws@8.5.10)(next@16.5.1(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.0.2)':
+  '@trpc/server@11.36.11(@types/express@5.0.6)(@types/ws@8.5.10)(next@16.5.1(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.0.2)':
     dependencies:
       typescript: 7.0.2
     optionalDependencies:
@@ -8131,11 +8131,11 @@ snapshots:
       '@types/ws': 8.5.10
       next: 16.5.1(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
 
-  '@trpc/tanstack-react-query@11.36.9(@tanstack/react-query@5.108.7(@types/react@19.3.3)(react@19.3.1))(@trpc/client@11.36.9(@trpc/server@11.36.9(@types/express@5.0.6)(@types/ws@8.5.10)(next@16.5.1(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.0.2))(typescript@7.0.2))(@trpc/server@11.36.9(@types/express@5.0.6)(@types/ws@8.5.10)(next@16.5.1(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.0.2))(react@19.3.1)(typescript@7.0.2)':
+  '@trpc/tanstack-react-query@11.36.11(@tanstack/react-query@5.108.7(@types/react@19.3.3)(react@19.3.1))(@trpc/client@11.36.11(@trpc/server@11.36.11(@types/express@5.0.6)(@types/ws@8.5.10)(next@16.5.1(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.0.2))(typescript@7.0.2))(@trpc/server@11.36.11(@types/express@5.0.6)(@types/ws@8.5.10)(next@16.5.1(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.0.2))(react@19.3.1)(typescript@7.0.2)':
     dependencies:
       '@tanstack/react-query': 5.108.7(@types/react@19.3.3)(react@19.3.1)
-      '@trpc/client': 11.36.9(@trpc/server@11.36.9(@types/express@5.0.6)(@types/ws@8.5.10)(next@16.5.1(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.0.2))(typescript@7.0.2)
-      '@trpc/server': 11.36.9(@types/express@5.0.6)(@types/ws@8.5.10)(next@16.5.1(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.0.2)
+      '@trpc/client': 11.36.11(@trpc/server@11.36.11(@types/express@5.0.6)(@types/ws@8.5.10)(next@16.5.1(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.0.2))(typescript@7.0.2)
+      '@trpc/server': 11.36.11(@types/express@5.0.6)(@types/ws@8.5.10)(next@16.5.1(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.0.2)
       react: 19.3.1
       typescript: 7.0.2
 
