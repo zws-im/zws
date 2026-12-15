@@ -34,7 +34,7 @@
 		"@trpc/client": "11.36.15",
 		"@trpc/tanstack-react-query": "11.36.15",
 		"@types/node": "26.6.12",
-		"@types/react": "19.3.3",
+		"@types/react": "19.3.4",
 		"@types/react-dom": "19.3.0",
 		"@zws.im/api": "workspace:*",
 		"apexcharts": "8.10.1",
