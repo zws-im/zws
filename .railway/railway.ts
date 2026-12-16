@@ -76,7 +76,7 @@ export default defineRailway((ctx) => {
 			GOOGLE_API_KEY: preserve(),
 			NODE_ENV: 'production',
 			REDIS_URL: redis.env.REDIS_URL,
-			SENTRY_DSN: 'https://ae4162112afa49b28bd43a0efdf421af@o296607.ingest.us.sentry.io/5700244',
+			SENTRY_DSN: 'https://ae4162112afa49b28bd43a0efdf421af@o141130.ingest.us.sentry.io/5700244',
 			SHORT_CHARS:
 				'["\\u200c","\\u200d","\\udb40\\udc61","\\udb40\\udc62","\\udb40\\udc63","\\udb40\\udc64","\\udb40\\udc65","\\udb40\\udc66","\\udb40\\udc67","\\udb40\\udc68","\\udb40\\udc69","\\udb40\\udc6a","\\udb40\\udc6b","\\udb40\\udc6c","\\udb40\\udc6d","\\udb40\\udc6e","\\udb40\\udc6f","\\udb40\\udc70","\\udb40\\udc71","\\udb40\\udc72","\\udb40\\udc73","\\udb40\\udc74","\\udb40\\udc75","\\udb40\\udc76","\\udb40\\udc77","\\udb40\\udc78","\\udb40\\udc79","\\udb40\\udc7a","\\udb40\\udc7f"]',
 			SHORT_LENGTH: '7',
