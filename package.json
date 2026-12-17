@@ -29,7 +29,7 @@
 		"oxlint": "1.97.0",
 		"oxlint-tsgolint": "7.0.2009",
 		"railway": "3.22.0",
-		"turbo": "2.11.14"
+		"turbo": "2.11.16"
 	},
 	"devEngines": {
 		"runtime": {
