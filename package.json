@@ -28,7 +28,7 @@
 		"oxfmt": "0.82.0",
 		"oxlint": "1.97.0",
 		"oxlint-tsgolint": "7.0.2009",
-		"railway": "3.22.0",
+		"railway": "3.23.1",
 		"turbo": "2.11.16"
 	},
 	"devEngines": {
