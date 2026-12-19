@@ -208,8 +208,8 @@ importers:
         specifier: 7.0.2009
         version: 7.0.2009
       railway:
-        specifier: 3.23.1
-        version: 3.23.1
+        specifier: 3.26.0
+        version: 3.26.0(@opentelemetry/api@1.9.1)
       turbo:
         specifier: 2.11.17
         version: 2.11.17
@@ -4579,10 +4579,15 @@ packages:
   queue-microtask@1.2.3:
     resolution: {integrity: sha512-NuaNSa6flKT5JaSYQzJok04JzTL1CA6aGhv5rfLW3PgqA+M2ChpZQnAC8h8i4ZFkBS8X5RqkDBHA7r4hej3K9A==}
 
-  railway@3.23.1:
-    resolution: {integrity: sha512-KTmPd/BskI0j5N71bUQvTqRqJ14aXyADDV4S0tDEu+nfODM4MncJWTJ/W+XxCpYFePzKOBb9kuUhB14HW3oWYw==}
+  railway@3.26.0:
+    resolution: {integrity: sha512-LWDtwNAtTUtIy8yvMi7TS4bufppUvJ5fD3TTbxRd/mYjCNBfkeIKo9d9EYWwMq+IRIqR+TPCgnGKMBJ0rYAiLA==}
     engines: {node: '>=22'}
     hasBin: true
+    peerDependencies:
+      '@opentelemetry/api': ^1.9.0
+    peerDependenciesMeta:
+      '@opentelemetry/api':
+        optional: true
 
   ramda-adjunct@5.1.0:
     resolution: {integrity: sha512-8qCpl2vZBXEJyNbi4zqcgdfHtcdsWjOGbiNSEnEBrM6Y0OKOT8UxJbIVGm1TIcjaSu2MxaWcgtsNlKlCk7o7qg==}
@@ -9465,10 +9470,12 @@ snapshots:
 
   queue-microtask@1.2.3: {}
 
-  railway@3.23.1:
+  railway@3.26.0(@opentelemetry/api@1.9.1):
     dependencies:
       '@graphql-typed-document-node/core': 3.2.0(graphql@16.14.2)
       graphql: 16.14.2
+    optionalDependencies:
+      '@opentelemetry/api': 1.9.1
 
   ramda-adjunct@5.1.0(ramda@0.30.1):
     dependencies:
