@@ -323,8 +323,8 @@ importers:
         specifier: 2.2.0
         version: 2.2.0(react@19.3.1)
       '@opennextjs/cloudflare':
-        specifier: 1.21.1
-        version: 1.21.1(next@16.5.3(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(supports-color@10.2.2)(wrangler@4.164.0(@cloudflare/workers-types@5.20261210.1)(@types/node@26.6.12))
+        specifier: 1.21.2
+        version: 1.21.2(next@16.5.3(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(supports-color@10.2.2)(wrangler@4.164.0(@cloudflare/workers-types@5.20261210.1)(@types/node@26.6.12))
       '@tailwindcss/postcss':
         specifier: 4.3.5
         version: 4.3.5
@@ -1562,8 +1562,8 @@ packages:
       diff:
         optional: true
 
-  '@opennextjs/cloudflare@1.21.1':
-    resolution: {integrity: sha512-EWsx5Kq6jO0gvdgsHAXg32/WN9xJS1pzexrJPvptKrMXXF1j3Ab3OzJUxhKvM57BWp8PoZW0odr0zvJ3NjTzvQ==}
+  '@opennextjs/cloudflare@1.21.2':
+    resolution: {integrity: sha512-JcXuXdEVzLln5Yh0sJfdQ6FNV73knXV/hLu2FKtrxeZvn3hvelQsMiDdSLyqjw7uLqd+RyY9pP6x1JXh+XLiSg==}
     hasBin: true
     peerDependencies:
       next: '>=15.5.31 <16 || >=16.5.2'
@@ -6593,7 +6593,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@opennextjs/cloudflare@1.21.1(next@16.5.3(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(supports-color@10.2.2)(wrangler@4.164.0(@cloudflare/workers-types@5.20261210.1)(@types/node@26.6.12))':
+  '@opennextjs/cloudflare@1.21.2(next@16.5.3(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(supports-color@10.2.2)(wrangler@4.164.0(@cloudflare/workers-types@5.20261210.1)(@types/node@26.6.12))':
     dependencies:
       '@ast-grep/napi': 0.45.3
       '@dotenvx/dotenvx': 2.34.1
