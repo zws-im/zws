@@ -26,7 +26,7 @@
 	"devDependencies": {
 		"knip": "6.57.0",
 		"oxfmt": "0.84.0",
-		"oxlint": "1.98.0",
+		"oxlint": "1.99.0",
 		"oxlint-tsgolint": "7.1.2000",
 		"railway": "3.26.0",
 		"turbo": "2.11.17"
