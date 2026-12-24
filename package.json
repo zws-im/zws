@@ -24,7 +24,7 @@
 		"envalid": "9.0.0"
 	},
 	"devDependencies": {
-		"knip": "6.57.0",
+		"knip": "6.58.0",
 		"oxfmt": "0.84.0",
 		"oxlint": "1.99.0",
 		"oxlint-tsgolint": "7.1.2000",
