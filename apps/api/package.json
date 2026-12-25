@@ -18,7 +18,7 @@
 		"@nestjs/core": "12.7.6",
 		"@nestjs/platform-express": "12.7.6",
 		"@nestjs/swagger": "12.2.0",
-		"@sentry/nestjs": "11.28.0",
+		"@sentry/nestjs": "11.29.0",
 		"@trpc/server": "11.37.2",
 		"convert": "8.3.0",
 		"cors": "2.8.6",
