@@ -27,8 +27,8 @@
 		"knip": "6.59.0",
 		"oxfmt": "0.85.0",
 		"oxlint": "1.100.0",
-		"oxlint-tsgolint": "7.1.2000",
 		"railway": "3.26.0",
+		"tsrs": "7.1.0",
 		"turbo": "2.11.18"
 	},
 	"devEngines": {
