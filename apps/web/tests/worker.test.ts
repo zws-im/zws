@@ -3,9 +3,11 @@ import { test } from 'node:test';
 import { convertV4MiniflareOptions, Miniflare, Response } from 'miniflare';
 import { unstable_readConfig as readConfig } from 'wrangler';
 
+const config = readConfig({ config: 'wrangler.jsonc' });
+assert.ok(config.assets?.directory);
+const assets = { ...config.assets, directory: config.assets.directory, routerConfig: { has_user_worker: true } };
+
 await test('built Worker redirects API paths and zero-width short links', { timeout: 30_000 }, async (t) => {
-	const config = readConfig({ config: 'wrangler.jsonc' });
-	assert.ok(config.assets);
 	const shortPath = `/${encodeURIComponent('\u200b'.repeat(7))}`;
 	const destination = 'https://example.com/';
 	let apiRequests = 0;
@@ -18,7 +20,7 @@ await test('built Worker redirects API paths and zero-width short links', { time
 			compatibilityDate: config.compatibility_date,
 			compatibilityFlags: config.compatibility_flags,
 			bindings: config.vars,
-			assets: { ...config.assets, routerConfig: { has_user_worker: true } },
+			assets,
 			outboundService: async (request) => {
 				assert.equal(request.url, `https://api.zws.im${shortPath}`);
 				assert.equal(request.method, 'GET');
@@ -41,8 +43,6 @@ await test('built Worker redirects API paths and zero-width short links', { time
 });
 
 await test('built Worker prefetches and hydrates homepage stats per request', { timeout: 30_000 }, async (t) => {
-	const config = readConfig({ config: 'wrangler.jsonc' });
-	assert.ok(config.assets);
 	let apiRequests = 0;
 
 	const worker = new Miniflare(
@@ -52,7 +52,7 @@ await test('built Worker prefetches and hydrates homepage stats per request', { 
 			compatibilityDate: config.compatibility_date,
 			compatibilityFlags: config.compatibility_flags,
 			bindings: config.vars,
-			assets: { ...config.assets, routerConfig: { has_user_worker: true } },
+			assets,
 			outboundService: async (request) => {
 				const url = new URL(request.url);
 				assert.equal(url.origin, 'https://api.zws.im');
