@@ -14,9 +14,9 @@
 	},
 	"dependencies": {
 		"@jonahsnider/util": "13.0.0",
-		"@nestjs/common": "12.7.6",
-		"@nestjs/core": "12.7.6",
-		"@nestjs/platform-express": "12.7.6",
+		"@nestjs/common": "12.8.0",
+		"@nestjs/core": "12.8.0",
+		"@nestjs/platform-express": "12.8.0",
 		"@nestjs/swagger": "12.2.0",
 		"@sentry/nestjs": "11.30.0",
 		"@trpc/server": "11.37.2",
@@ -35,7 +35,7 @@
 		"zod-openapi": "6.0.3"
 	},
 	"devDependencies": {
-		"@nestjs/testing": "12.7.6",
+		"@nestjs/testing": "12.8.0",
 		"@testcontainers/postgresql": "12.2.4",
 		"@trpc/client": "11.37.2",
 		"@tsconfig/node26": "26.0.2",
